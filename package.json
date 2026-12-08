@@ -9,6 +9,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "fetch:data": "node scripts/fetchChampionData.ts",
+    "fetch:items": "node scripts/fetchItemData.ts",
     "data": "node scripts/fetchChampionData.ts",
     "data:legacy": "node scripts/build-data.mjs",
     "patches": "node scripts/fetch-patch-notes.mjs"

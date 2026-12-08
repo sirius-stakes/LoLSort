@@ -1,0 +1,3060 @@
+{
+  "meta": {
+    "version": "16.23.1",
+    "locale": "ja_JP",
+    "generatedAt": "2026-12-08T18:15:50.620Z",
+    "itemCount": 112,
+    "completedCount": 105,
+    "bootsCount": 7,
+    "sources": [
+      "Data Dragon (Riot Games) — item names, descriptions, stats, prices and icons",
+      "Japanese keyword parser — item effect tags"
+    ]
+  },
+  "items": [
+    {
+      "id": "3003",
+      "name": "アークエンジェル スタッフ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3003.png",
+      "plaintext": "最大マナを基に魔力が上昇",
+      "description": "魔力 70 マナ 600 スキルヘイスト 25 畏怖 増加マナの1% にあたる魔力を獲得する。 マナフロー (8秒、最大5チャージ) スキルが命中すると 最大マナが5 (相手がチャンピオンの場合は2倍)増加する。 最大マナが360 になると、 「セラフ エンブレイス」 に変化する。",
+      "gold": {
+        "base": 450,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 600,
+        "ap": 70,
+        "abilityHaste": 25
+      },
+      "tags": [
+        "SpellDamage",
+        "Mana",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3504",
+      "name": "アーデント センサー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3504.png",
+      "plaintext": "他のユニットへシールドおよび回復効果を付与すると、その対象と自身の両方に攻撃速度増加と通常攻撃時の追加魔法ダメージが付与される",
+      "description": "魔力 45 体力回復量とシールド量 10% 基本マナ自動回復 125% 移動速度 4% サンクティファイ 味方に体力回復効果またはシールドを付与すると、6秒間、自身とその味方の両方が強化され、 攻撃速度が25% 増加して、 20の魔法ダメージ 通常攻撃時効果 を与える。",
+      "gold": {
+        "base": 700,
+        "total": 2200,
+        "sell": 1540,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 45,
+        "moveSpeedPercent": 4,
+        "healShieldPower": 10,
+        "manaRegenPercent": 125
+      },
+      "tags": [
+        "AttackSpeed",
+        "SpellDamage",
+        "ManaRegen",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3158",
+      "name": "アイオニア ブーツ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3158.png",
+      "plaintext": "移動速度が上昇し、クールダウンを短縮",
+      "description": "スキルヘイスト 10 移動速度 45 アイオニアン・インサイト 10のサモナースペルヘイストを獲得する。",
+      "gold": {
+        "base": 350,
+        "total": 900,
+        "sell": 630,
+        "purchasable": true
+      },
+      "stats": {
+        "moveSpeed": 45,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Boots",
+        "CooldownReduction"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6662",
+      "name": "アイスボーン ガントレット",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6662.png",
+      "plaintext": "魔法防御が大幅に増加。自動効果で周囲の敵にスロウ効果を付与。周囲でスキルが使用されると、エネルギー波を放ってダメージとスロウ効果を付与。",
+      "description": "体力 300 物理防御 50 スキルヘイスト 15 追撃 スキル使用後、次の通常攻撃が 追加物理ダメージ 通常攻撃時効果 を与え、2秒間、 スロウ効果 を与える凍てつくゾーンを発生させる。",
+      "gold": {
+        "base": 800,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 300,
+        "armor": 50,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "Armor",
+        "CooldownReduction",
+        "Slow",
+        "OnHit",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー"
+      ]
+    },
+    {
+      "id": "6696",
+      "name": "アクシオム アーク",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6696.png",
+      "plaintext": "",
+      "description": "攻撃力 55 脅威 18 スキルヘイスト 20 流転 ダメージを与えてから3秒以内にそのチャンピオンが倒されると、アルティメットスキルの合計クールダウンが一部解消される。",
+      "gold": {
+        "base": 363,
+        "total": 2750,
+        "sell": 1925,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "lethality": 18,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "Damage",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "2522",
+      "name": "アクチュアライザー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2522.png",
+      "plaintext": "",
+      "description": "魔力 90 マナ 300 スキルヘイスト 10 本気のマナ (0秒) 8秒間、自身のマナが強化される。強化中は、スキルのマナコストが100%増加し、スキルダメージ、シールド量、体力回復量が0増加し、通常スキルのクールダウンの進行が30%加速する。",
+      "gold": {
+        "base": 750,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 300,
+        "ap": 90,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "SpellDamage",
+        "Mana",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "8020",
+      "name": "アビサル マスク",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/8020.png",
+      "plaintext": "",
+      "description": "体力 350 魔法防御 45 スキルヘイスト 15 荒廃 周囲の敵チャンピオンが受ける 魔法ダメージ が12%増加する。",
+      "gold": {
+        "base": 1000,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 45,
+        "hp": 350,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "CooldownReduction",
+        "MagicResist",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3179",
+      "name": "アンブラル グレイブ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3179.png",
+      "plaintext": "定期的に罠とワードを見破る",
+      "description": "攻撃力 60 脅威 18 スキルヘイスト 15 ナイトストーカー 少しの間敵から視認されずにいると、チャンピオンに対する次の通常攻撃が追加 確定ダメージ を与える。 ブラックアウト 敵のステルス ワードやトラップの近くにいるとき、少しの間両方を可視化する。ワードを可視化している間、通常攻撃でそのワードに追加ダメージを与える。",
+      "gold": {
+        "base": 750,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 60,
+        "lethality": 18,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Damage",
+        "Vision",
+        "CooldownReduction",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "6673",
+      "name": "イモータル シールドボウ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6673.png",
+      "plaintext": "",
+      "description": "攻撃力 55 クリティカル率 25% ライフライン ダメージを受け、そのダメージにより体力が最大値の30%未満になる場合、3秒間 シールド を得る。",
+      "gold": {
+        "base": 825,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 55
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与"
+      ]
+    },
+    {
+      "id": "3031",
+      "name": "インフィニティ エッジ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3031.png",
+      "plaintext": "クリティカルが大きく強化",
+      "description": "攻撃力 75 クリティカル率 25% クリティカルダメージ 30%",
+      "gold": {
+        "base": 725,
+        "total": 3500,
+        "sell": 2450,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 75,
+        "critDamage": 30
+      },
+      "tags": [
+        "CriticalStrike",
+        "Damage"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3091",
+      "name": "ウィッツ エンド",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3091.png",
+      "plaintext": "魔法ダメージから身を守り、死の淵から生還させる",
+      "description": "攻撃速度 50% 魔法防御 45 行動妨害耐性 20% フレイ 通常攻撃が 追加魔法ダメージ 通常攻撃時効果 を与える。",
+      "gold": {
+        "base": 550,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 45,
+        "attackSpeed": 50,
+        "tenacity": 20
+      },
+      "tags": [
+        "SpellBlock",
+        "AttackSpeed",
+        "OnHit",
+        "Tenacity"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "行動妨害耐性"
+      ]
+    },
+    {
+      "id": "3135",
+      "name": "ヴォイド スタッフ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3135.png",
+      "plaintext": "魔法ダメージが上昇",
+      "description": "魔力 95 魔法防御貫通 40%",
+      "gold": {
+        "base": 1050,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 95,
+        "magicPenPercent": 40
+      },
+      "tags": [
+        "MagicPenetration",
+        "SpellDamage"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "魔法防御貫通"
+      ]
+    },
+    {
+      "id": "3508",
+      "name": "エッセンス リーバー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3508.png",
+      "plaintext": "",
+      "description": "攻撃力 50 スキルヘイスト 20 クリティカル率 25% 追撃 スキル使用後、次の通常攻撃で 追加物理ダメージ を与え、 マナ 通常攻撃時効果 を回復する。",
+      "gold": {
+        "base": 500,
+        "total": 3050,
+        "sell": 2135,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 50,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike",
+        "ManaRegen",
+        "CooldownReduction",
+        "OnHit",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3026",
+      "name": "ガーディアン エンジェル",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3026.png",
+      "plaintext": "一定時間ごとに、チャンピオンを死亡時に復活させる",
+      "description": "攻撃力 55 物理防御 45 起死回生 体力がゼロになった際に4秒間、 固有時停止 状態となる。その後、 基本体力の50% と 最大マナの100% を回復する。",
+      "gold": {
+        "base": 800,
+        "total": 3200,
+        "sell": 1280,
+        "purchasable": true
+      },
+      "stats": {
+        "armor": 45,
+        "ad": 55
+      },
+      "tags": [
+        "Armor",
+        "Damage"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "無敵/固有防御(ゾーニャ/GA等)"
+      ]
+    },
+    {
+      "id": "3124",
+      "name": "グインソー レイジブレード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3124.png",
+      "plaintext": "",
+      "description": "攻撃力 30 魔力 30 攻撃速度 25% 激憤 通常攻撃が 30の追加魔法ダメージ 通常攻撃時効果 を与える。 シージングストライク 通常攻撃を行うと4秒間、 攻撃速度が8% 増加する(最大4回スタック)。 スタックが最大の間は、通常攻撃3回ごとに 通常攻撃時効果 を2回適用する。",
+      "gold": {
+        "base": 1025,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 30,
+        "ad": 30,
+        "attackSpeed": 25
+      },
+      "tags": [
+        "Damage",
+        "AttackSpeed",
+        "SpellDamage",
+        "OnHit"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6672",
+      "name": "クラーケン スレイヤー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6672.png",
+      "plaintext": "",
+      "description": "攻撃力 45 攻撃速度 40% 移動速度 4% 打倒 通常攻撃が3回ごとに 追加物理ダメージ 通常攻撃時効果 を与える。このダメージは減少体力に応じて増加する。",
+      "gold": {
+        "base": 325,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 45,
+        "attackSpeed": 40,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "Damage",
+        "AttackSpeed",
+        "OnHit",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3008",
+      "name": "グラトナス ブーツ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3008.png",
+      "plaintext": "最大マナを基に攻撃力が上昇",
+      "description": "移動速度 45 オムニヴァンプ 4% 撃破 チャンピオンのキルまたはアシストでオムニヴァンプを0.6%獲得する。この効果は10回までスタックする。",
+      "gold": {
+        "base": 800,
+        "total": 1100,
+        "sell": 770,
+        "purchasable": true
+      },
+      "stats": {
+        "moveSpeed": 45,
+        "omnivamp": 4
+      },
+      "tags": [
+        "LifeSteal",
+        "SpellVamp",
+        "Boots"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "移動速度増加",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "3137",
+      "name": "クリプトブルーム",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3137.png",
+      "plaintext": "発動ですべてのデバフを無効化し、移動速度がかなり増加",
+      "description": "魔力 75 魔法防御貫通 30% スキルヘイスト 20 死から命へ 自身がダメージを与えたチャンピオンが3秒以内に倒されると、その残骸から新星が発生する。この新星は 体力を回復 する。",
+      "gold": {
+        "base": 200,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 75,
+        "magicPenPercent": 30,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "SpellDamage",
+        "MagicPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "魔法防御貫通"
+      ]
+    },
+    {
+      "id": "2504",
+      "name": "ケイニック ルーケルン",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2504.png",
+      "plaintext": "",
+      "description": "体力 400 魔法防御 80 基本体力自動回復 100% メイジベイン 15秒間魔法ダメージを受けずにいると、 魔法ダメージを防ぐシールド を獲得する。",
+      "gold": {
+        "base": 800,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 80,
+        "hp": 400,
+        "hpRegenPercent": 100
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "HealthRegen"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与"
+      ]
+    },
+    {
+      "id": "6609",
+      "name": "ケミパンク チェーンソード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6609.png",
+      "plaintext": "",
+      "description": "攻撃力 45 体力 450 スキルヘイスト 15 両断 敵チャンピオンに物理ダメージを与えると、3秒間 40%の「負傷」 を付与する。",
+      "gold": {
+        "base": 250,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 450,
+        "ad": 45,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "重傷"
+      ]
+    },
+    {
+      "id": "4629",
+      "name": "コズミック ドライブ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4629.png",
+      "plaintext": "大量のクールダウン短縮",
+      "description": "魔力 70 体力 350 スキルヘイスト 25 移動速度 4% スペルダンス チャンピオンに 魔法ダメージ または 確定ダメージ を与えると、4秒間 移動速度が 増加する。",
+      "gold": {
+        "base": 450,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "ap": 70,
+        "moveSpeedPercent": 4,
+        "abilityHaste": 25
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6676",
+      "name": "コレクター",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6676.png",
+      "plaintext": "",
+      "description": "攻撃力 50 脅威 10 クリティカル率 25% 死 体力が5%未満のチャンピオンにとどめを刺す。 税金 チャンピオンをキルした際、 25の追加ゴールド を獲得する。",
+      "gold": {
+        "base": 525,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 50,
+        "lethality": 10
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "6610",
+      "name": "サンダード スカイ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6610.png",
+      "plaintext": "",
+      "description": "攻撃力 40 体力 400 スキルヘイスト 10 ライトシールドストライク チャンピオンに対する最初の通常攻撃が クリティカル になり、 体力を回復 する。",
+      "gold": {
+        "base": 900,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 400,
+        "ad": 40,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3068",
+      "name": "サンファイア イージス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3068.png",
+      "plaintext": "物理防御が大幅に増加。周囲の敵に常にダメージを与える。敵に移動不能効果を与えると、波状の炎を放ってダメージを与える。",
+      "description": "体力 350 物理防御 50 スキルヘイスト 10 猛火 ダメージを受けるか与えると、3秒間、周囲の敵に毎秒 の魔法ダメージ を与える。",
+      "gold": {
+        "base": 700,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "armor": 50,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Health",
+        "Armor",
+        "Aura",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3050",
+      "name": "ジーク コンバージェンス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3050.png",
+      "plaintext": "アルティメットスキル使用時に自身と味方に追加効果を付与",
+      "description": "体力 300 物理防御 25 魔法防御 25 スキルヘイスト 10 氷炎のテンペスト アルティメットスキルを使用すると自身の周りに5秒間、嵐を発生させる。この嵐は敵チャンピオンに毎秒 30の魔法ダメージ を与え、対象に30%の スロウ効果 を付与する。",
+      "gold": {
+        "base": 700,
+        "total": 2200,
+        "sell": 1540,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 25,
+        "hp": 300,
+        "armor": 25,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "Armor",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー"
+      ]
+    },
+    {
+      "id": "4645",
+      "name": "シャドウフレイム",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4645.png",
+      "plaintext": "",
+      "description": "魔力 110 魔法防御貫通 15 シンダーブルーム 体力が40%未満の敵に対する魔法ダメージ および 確定ダメージ が クリティカル となり、ダメージが20%増加する。",
+      "gold": {
+        "base": 900,
+        "total": 3200,
+        "sell": 2240,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 110,
+        "magicPen": 15
+      },
+      "tags": [
+        "SpellDamage",
+        "MagicPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "魔法防御貫通"
+      ]
+    },
+    {
+      "id": "2065",
+      "name": "シュレリアの戦歌",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2065.png",
+      "plaintext": "発動すると周囲の味方の速度が上昇する",
+      "description": "魔力 50 スキルヘイスト 15 移動速度 4% 基本マナ自動回復 125% 感動的スピーチ 周囲の味方の移動速度を4秒間、 30% 増加させる。",
+      "gold": {
+        "base": 400,
+        "total": 2200,
+        "sell": 1540,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 50,
+        "moveSpeedPercent": 4,
+        "abilityHaste": 15,
+        "manaRegenPercent": 125
+      },
+      "tags": [
+        "SpellDamage",
+        "ManaRegen",
+        "Active",
+        "CooldownReduction",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3161",
+      "name": "ショウジンの矛",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3161.png",
+      "plaintext": "敵チャンピオンからの被ダメージを一定量軽減する。周囲に複数の敵チャンピオンがいると短時間だけ効果がさらに増加する。",
+      "description": "攻撃力 45 体力 450 ドラゴンフォース 通常スキルヘイストが25増加する。 研ぎ澄ました意志 スキルでダメージを与えると6秒間、チャンピオンスキルおよび自動効果で与えるダメージが3%増加する(4回スタック)。",
+      "gold": {
+        "base": 675,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 450,
+        "ad": 45
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3009",
+      "name": "スイフトネス ブーツ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3009.png",
+      "plaintext": "移動速度が上昇し、スロウ効果が減少",
+      "description": "移動速度 55 俊足 スロウ効果 が25%低下する。",
+      "gold": {
+        "base": 700,
+        "total": 1000,
+        "sell": 700,
+        "purchasable": true
+      },
+      "stats": {
+        "moveSpeed": 55
+      },
+      "tags": [
+        "Boots"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3087",
+      "name": "スタティック シヴ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3087.png",
+      "plaintext": "移動によってチャージし、通常攻撃でチャージした雷撃を放つ",
+      "description": "攻撃力 45 魔力 45 攻撃速度 30% 移動速度 4% エレクトロスパーク エネルギー充填状態の通常攻撃 で連鎖する電撃を放ち、周囲の対象に 通常攻撃時効果 を付与し、 魔法ダメージ を与える。 エレクトロショック 通常攻撃時に エネルギー充填 のスタックが追加で増加する。",
+      "gold": {
+        "base": 625,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 45,
+        "ad": 45,
+        "attackSpeed": 30,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "Damage",
+        "AttackSpeed",
+        "SpellDamage",
+        "OnHit",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3053",
+      "name": "ステラックの篭手",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3053.png",
+      "plaintext": "大ダメージから身を守る",
+      "description": "体力 400 行動妨害耐性 20% 獲物を狙う爪 攻撃力 が増加する。 ライフライン ダメージを受け、そのダメージにより体力が最大値の30%未満になる場合、 シールド を得る。このシールドは4.5秒かけて徐々に減少する。",
+      "gold": {
+        "base": 775,
+        "total": 3200,
+        "sell": 2240,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 400,
+        "tenacity": 20
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "Tenacity"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "行動妨害耐性",
+        "シールド付与"
+      ]
+    },
+    {
+      "id": "4646",
+      "name": "ストームサージ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4646.png",
+      "plaintext": "",
+      "description": "魔力 90 魔法防御貫通 15 移動速度 6% ストームレイダー チャンピオンに対して、2.5秒以内にその最大体力の25%にあたるダメージを与えると、対象に 「スコール」 を付与する。 スコール 2秒後、 の魔法ダメージ を与える。 「スコール」 が発動する前に対象が倒されると、周囲の敵にダメージを与える。",
+      "gold": {
+        "base": 800,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 90,
+        "moveSpeedPercent": 6,
+        "magicPen": 15
+      },
+      "tags": [
+        "SpellDamage",
+        "GoldPer",
+        "NonbootsMovement",
+        "MagicPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加",
+        "魔法防御貫通"
+      ]
+    },
+    {
+      "id": "3095",
+      "name": "ストームレイザー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3095.png",
+      "plaintext": "他のエネルギー充填状態の効果を大幅に強化する",
+      "description": "攻撃力 50 攻撃速度 25% クリティカル率 25% エネルギー充填 移動と通常攻撃で エネルギー充填状態の通常攻撃 を行えるようになる。 稲妻 エネルギー充填状態の通常攻撃 が 0の追加魔法ダメージ を与え、 1.5秒間、移動速度を45% 増加させる。",
+      "gold": {
+        "base": 700,
+        "total": 3200,
+        "sell": 2240,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 50,
+        "attackSpeed": 25
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike",
+        "AttackSpeed",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6631",
+      "name": "ストライドブレイカー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6631.png",
+      "plaintext": "",
+      "description": "攻撃力 40 攻撃速度 25% 体力 450 なぎ払い 通常攻撃が周囲の敵にも 物理ダメージ を与える。 破壊の衝撃波 周囲の敵に 物理ダメージ と35%の スロウ効果 を与える。 命中したチャンピオン1体につき 35%の増加移動速度 を得る。この増加移動速度は3秒間かけて減衰する。",
+      "gold": {
+        "base": 750,
+        "total": 3300,
+        "sell": 2310,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 450,
+        "ad": 40,
+        "attackSpeed": 25
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "AttackSpeed",
+        "Slow"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー"
+      ]
+    },
+    {
+      "id": "3065",
+      "name": "スピリット ビサージュ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3065.png",
+      "plaintext": "体力とすべての回復効果が増加",
+      "description": "体力 400 魔法防御 50 スキルヘイスト 10 基本体力自動回復 100% 無限の胆力 自身が受けるすべての回復効果とシールド耐久値が25%増加する。",
+      "gold": {
+        "base": 650,
+        "total": 2700,
+        "sell": 1890,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 50,
+        "hp": 400,
+        "abilityHaste": 10,
+        "hpRegenPercent": 100
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "HealthRegen",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6694",
+      "name": "セリルダの怨恨",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6694.png",
+      "plaintext": "",
+      "description": "攻撃力 45 物理防御貫通 35% スキルヘイスト 15 厳寒 攻撃スキルが、体力50%未満の敵に1秒間30%の スロウ効果 を与える。",
+      "gold": {
+        "base": 500,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 45,
+        "armorPenPercent": 35,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Damage",
+        "CooldownReduction",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー",
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "3020",
+      "name": "ソーサラー シューズ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3020.png",
+      "plaintext": "移動速度と魔法ダメージが上昇",
+      "description": "魔法防御貫通 12 移動速度 45",
+      "gold": {
+        "base": 800,
+        "total": 1100,
+        "sell": 770,
+        "purchasable": true
+      },
+      "stats": {
+        "moveSpeed": 45,
+        "magicPen": 12
+      },
+      "tags": [
+        "Boots",
+        "MagicPenetration"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "移動速度増加",
+        "魔法防御貫通"
+      ]
+    },
+    {
+      "id": "3157",
+      "name": "ゾーニャの砂時計",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3157.png",
+      "plaintext": "発動ですべての行動が不可になるが、一定時間無敵になる",
+      "description": "魔力 105 物理防御 50 時間停止 2.5秒間 固有時停止 状態になる。",
+      "gold": {
+        "base": 450,
+        "total": 3250,
+        "sell": 2275,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 105,
+        "armor": 50
+      },
+      "tags": [
+        "Armor",
+        "SpellDamage",
+        "Active"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "無敵/固有防御(ゾーニャ/GA等)"
+      ]
+    },
+    {
+      "id": "3075",
+      "name": "ソーンメイル",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3075.png",
+      "plaintext": "",
+      "description": "体力 150 物理防御 75 棘 通常攻撃を受けると、攻撃者に 魔法ダメージ を与え、対象がチャンピオンだった場合は、3秒間40%の 「負傷」 を付与する。",
+      "gold": {
+        "base": 450,
+        "total": 2450,
+        "sell": 1715,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 150,
+        "armor": 75
+      },
+      "tags": [
+        "Health",
+        "Armor"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "重傷"
+      ]
+    },
+    {
+      "id": "3190",
+      "name": "ソラリのロケット",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3190.png",
+      "plaintext": "発動すると周辺の味方にダメージを軽減するシールドを付与",
+      "description": "体力 200 物理防御 30 魔法防御 30 スキルヘイスト 10 献身 周囲の味方に耐久値 290 - 360のシールド を付与する。シールドは2.5秒かけて減衰する。",
+      "gold": {
+        "base": 700,
+        "total": 2200,
+        "sell": 1540,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 30,
+        "hp": 200,
+        "armor": 30,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "Armor",
+        "Aura",
+        "Active",
+        "MagicResist",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与"
+      ]
+    },
+    {
+      "id": "3748",
+      "name": "タイタン ハイドラ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3748.png",
+      "plaintext": "所持者の体力に応じた範囲効果ダメージを与える",
+      "description": "攻撃力 40 体力 600 なぎ払い 通常攻撃時に通常攻撃時効果で対象の背後にいる敵に 物理ダメージ を与える。 巨大な三日月 次の 「なぎ払い」 が強化されて 追加物理ダメージ 通常攻撃時効果 を与え、対象の背後にいる敵に 追加物理ダメージ を与える。",
+      "gold": {
+        "base": 50,
+        "total": 3300,
+        "sell": 2310,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 600,
+        "ad": 40
+      },
+      "tags": [
+        "Health",
+        "HealthRegen",
+        "Damage",
+        "OnHit"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6333",
+      "name": "デス ダンス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6333.png",
+      "plaintext": "",
+      "description": "攻撃力 60 物理防御 50 スキルヘイスト 15 強行突破 受けたダメージの一定割合を3秒かけて受けるようになる。 拒絶 直前の3秒以内にダメージを与えていたチャンピオンが倒されると、 「強行突破」 の残りダメージが除去されて、2秒かけて 体力 を回復する。",
+      "gold": {
+        "base": 275,
+        "total": 3300,
+        "sell": 2310,
+        "purchasable": true
+      },
+      "stats": {
+        "armor": 50,
+        "ad": 60,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Armor",
+        "Damage",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3742",
+      "name": "デッド マン プレート",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3742.png",
+      "plaintext": "移動によって「熾烈」をためて敵を攻撃する",
+      "description": "体力 350 物理防御 55 移動速度 4% シップレッカー 移動中に最大で 20の増加移動速度 を獲得する。次の通常攻撃が増加した移動速度のエネルギーを放出して 追加物理ダメージ を与える。 不沈 スロウ効果 が15%軽減される。",
+      "gold": {
+        "base": 900,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "armor": 55,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "Health",
+        "Armor",
+        "Slow",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3302",
+      "name": "テルミヌス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3302.png",
+      "plaintext": "一定時間ごとに、ミニオンをキルした時に周辺の仲間を回復し、ゴールドを付与する効果を発生させる",
+      "description": "攻撃力 30 攻撃速度 35% シャドウ 通常攻撃が 0の追加魔法ダメージ 通常攻撃時効果 を与える。 ジャクスタポジション チャンピオンに対する通常攻撃時に、通常攻撃時効果を 「ライト」 と 「ダーク」 の間で切り替える。 「ライト」 の通常攻撃は物理防御 と 魔法防御 を5秒間 増加させる。 「ダーク」 の通常攻撃は、 物理防御貫通 と 魔法防御貫通 を5秒間10%増加させる。",
+      "gold": {
+        "base": 1100,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 30,
+        "attackSpeed": 35
+      },
+      "tags": [
+        "Damage",
+        "AttackSpeed",
+        "OnHit",
+        "MagicPenetration",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通",
+        "魔法防御貫通"
+      ]
+    },
+    {
+      "id": "6621",
+      "name": "ドーンコア",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6621.png",
+      "plaintext": "",
+      "description": "魔力 45 体力回復量とシールド量 16% 基本マナ自動回復 100% ファーストライト 基本マナ自動回復100%ごとに、 体力回復量とシールド量が2% 、 魔力が15 増加する。",
+      "gold": {
+        "base": 450,
+        "total": 2500,
+        "sell": 1750,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 45,
+        "healShieldPower": 16,
+        "manaRegenPercent": 100
+      },
+      "tags": [
+        "SpellDamage",
+        "ManaRegen"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3036",
+      "name": "ドミニク リガード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3036.png",
+      "plaintext": "体力と物理防御の高い敵を打倒する",
+      "description": "攻撃力 35 物理防御貫通 35% クリティカル率 25% ジャイアント スレイヤー 対象チャンピオンの増加体力に応じて、最大15%の追加ダメージを与える。このダメージは増加体力が1500のときに最大になる。",
+      "gold": {
+        "base": 550,
+        "total": 3300,
+        "sell": 2310,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 35,
+        "armorPenPercent": 35
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "3078",
+      "name": "トリニティ フォース",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3078.png",
+      "plaintext": "圧倒的ダメージ",
+      "description": "攻撃力 36 攻撃速度 30% 体力 333 スキルヘイスト 15 追撃 スキル使用後、次の通常攻撃で 追加物理ダメージ 通常攻撃時効果 を与える。 加速 通常攻撃で2秒間、 移動速度が20 増加する。",
+      "gold": {
+        "base": 133,
+        "total": 3333,
+        "sell": 2333,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 333,
+        "ad": 36,
+        "attackSpeed": 30,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "AttackSpeed",
+        "CooldownReduction",
+        "OnHit",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3814",
+      "name": "ナイト エッジ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3814.png",
+      "plaintext": "一定時間ごとに敵のスキルを無効化する",
+      "description": "攻撃力 50 脅威 15 体力 250 打消し 次に敵から受けるスキルをブロックするスペルシールドを獲得する。",
+      "gold": {
+        "base": 850,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 250,
+        "ad": 50,
+        "lethality": 15
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通",
+        "シールド付与",
+        "スペルシールド"
+      ]
+    },
+    {
+      "id": "6675",
+      "name": "ナヴォリ フリッカーブレード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6675.png",
+      "plaintext": "",
+      "description": "攻撃速度 40% クリティカル率 25% 移動速度 4% 至上 通常攻撃でアルティメット以外のスキルの残りクールダウンが 15% 短縮する。",
+      "gold": {
+        "base": 950,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "attackSpeed": 40,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "CriticalStrike",
+        "AttackSpeed",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3115",
+      "name": "ナッシャー トゥース",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3115.png",
+      "plaintext": "攻撃速度、魔力が上昇し、クールダウンを短縮",
+      "description": "魔力 80 攻撃速度 50% スキルヘイスト 15 イカシアの牙 通常攻撃が 追加魔法ダメージ 通常攻撃時効果 を与える。",
+      "gold": {
+        "base": 500,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 80,
+        "attackSpeed": 50,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "AttackSpeed",
+        "SpellDamage",
+        "OnHit",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3006",
+      "name": "バーサーカー ブーツ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3006.png",
+      "plaintext": "移動速度と攻撃速度が上昇",
+      "description": "攻撃速度 30% 移動速度 45",
+      "gold": {
+        "base": 300,
+        "total": 1100,
+        "sell": 770,
+        "purchasable": true
+      },
+      "stats": {
+        "moveSpeed": 45,
+        "attackSpeed": 30
+      },
+      "tags": [
+        "AttackSpeed",
+        "Boots"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "2520",
+      "name": "バスティオンブレイカー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2520.png",
+      "plaintext": "",
+      "description": "攻撃力 55 脅威 18 スキルヘイスト 15 シェイプドチャージ (0秒) チャンピオンまたはエピックモンスターにスキルダメージを与えると、追加で 0の確定ダメージ を与える。 サボタージュ 敵チャンピオンにダメージを与えてから3秒以内にその対象からキルまたはアシストを奪うと、25000秒間「サボタージュ」を獲得する。「サボタージュ」を獲得している間は、エピックモンスターまたはタワーに次に通常攻撃を行った際に3秒かけて追加で 0の確定ダメージ を与える。",
+      "gold": {
+        "base": 663,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "lethality": 18,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Damage",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "3181",
+      "name": "ハルブレイカー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3181.png",
+      "plaintext": "",
+      "description": "攻撃力 40 体力 500 移動速度 4% 艦長 チャンピオンまたはエピックモンスターに対する通常攻撃5回ごとに 追加物理ダメージ を与える。対象が建造物の場合はこのダメージが増加する。 乗船部隊 周囲にいる味方の砲撃ミニオンおよびスーパーミニオンの 物理防御 と 魔法防御 が増加する。",
+      "gold": {
+        "base": 175,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 500,
+        "ad": 40,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3102",
+      "name": "バンシー ヴェール",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3102.png",
+      "plaintext": "一定時間ごとに敵のスキルを無効化する",
+      "description": "魔力 105 魔法防御 40 打消し 次に敵から受けるスキルをブロックするスペルシールドを獲得する。",
+      "gold": {
+        "base": 200,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 40,
+        "ap": 105
+      },
+      "tags": [
+        "SpellBlock",
+        "SpellDamage"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与",
+        "スペルシールド"
+      ]
+    },
+    {
+      "id": "2524",
+      "name": "バンドルパイプ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2524.png",
+      "plaintext": "",
+      "description": "体力 200 スキルヘイスト 15 物理防御 20 魔法防御 20 ファンファーレ 敵チャンピオンに スロウ効果 または 移動不能効果 を付与すると、0秒間「ファンファーレ」を獲得する。「ファンファーレ」は 移動速度を20 増加させる。「ファンファーレ」を獲得中は、自身を含む周囲の味方の 攻撃速度が0 増加する。",
+      "gold": {
+        "base": 800,
+        "total": 2300,
+        "sell": 1610,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 20,
+        "hp": 200,
+        "armor": 20,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "Armor",
+        "AttackSpeed",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6697",
+      "name": "ヒュブリス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6697.png",
+      "plaintext": "",
+      "description": "攻撃力 55 脅威 18 スキルヘイスト 10 エミネンス 直前の3秒以内にダメージを与えていたチャンピオンが倒されると、90秒間 攻撃力が0 + キルしたチャンピオンごとに0 増加する。",
+      "gold": {
+        "base": 750,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "lethality": 18,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Damage",
+        "Active",
+        "CooldownReduction",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "3046",
+      "name": "ファントム ダンサー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3046.png",
+      "plaintext": "敵を攻撃すると移動速度が上昇し、体力が低い場合にシールドを発生させる",
+      "description": "攻撃速度 65% クリティカル率 25% 移動速度 10% 幽霊のワルツ ゴースト化 する。",
+      "gold": {
+        "base": 950,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "attackSpeed": 65,
+        "moveSpeedPercent": 10
+      },
+      "tags": [
+        "CriticalStrike",
+        "AttackSpeed",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "2512",
+      "name": "フィーンドハンターの矢",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2512.png",
+      "plaintext": "",
+      "description": "攻撃速度 45% クリティカル率 25% 移動速度 4% 夜警 アルティメットスキルヘイストが30増加する。 連射 アルティメットスキルを使用後、8秒間、次の3回の通常攻撃の 攻撃速度が50% 増加し、通常のクリティカルダメージの80%にあたるクリティカルダメージを与える。通常攻撃が元々クリティカルになる場合、代わりに 15%の追加確定ダメージ を与える。",
+      "gold": {
+        "base": 850,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "attackSpeed": 45,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "CriticalStrike",
+        "AttackSpeed",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3071",
+      "name": "ブラック クリーバー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3071.png",
+      "plaintext": "敵チャンピオンに物理ダメージを与えると、その対象の物理防御が低下",
+      "description": "攻撃力 45 体力 400 スキルヘイスト 20 カーブ チャンピオンに 物理ダメージ を与えると、6秒間、対象の 物理防御を6% 低下させる(5回スタック可能)。 熱情 物理ダメージ を与えると、2秒間、 移動速度が0 増加する。",
+      "gold": {
+        "base": 225,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 400,
+        "ad": 45,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "CooldownReduction",
+        "OnHit",
+        "NonbootsMovement",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3072",
+      "name": "ブラッドサースター",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3072.png",
+      "plaintext": "攻撃力、ライフ スティールが上昇。ライフ スティールで最大体力を超えて回復が可能。",
+      "description": "攻撃力 80 ライフ スティール 15% イコルシールド ライフスティールで得た余剰の体力が シールド に変換される。",
+      "gold": {
+        "base": 325,
+        "total": 3400,
+        "sell": 2380,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 80,
+        "lifesteal": 15
+      },
+      "tags": [
+        "Damage",
+        "LifeSteal"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "8010",
+      "name": "ブラッドレターの呪い",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/8010.png",
+      "plaintext": "",
+      "description": "魔力 65 体力 400 スキルヘイスト 15 邪悪な腐敗 スキルや固有スキルでチャンピオンに 魔法ダメージ を与えると、6秒間、対象の 魔法防御を7.5% 低下させる(4回スタック可能)。",
+      "gold": {
+        "base": 750,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 400,
+        "ap": 65,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "CooldownReduction",
+        "MagicPenetration"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3047",
+      "name": "プレート スチールキャップ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3047.png",
+      "plaintext": "移動速度が上昇し、通常攻撃によって受けるダメージが軽減",
+      "description": "物理防御 25 移動速度 45 プレート 通常攻撃で受けるダメージを10%軽減する。",
+      "gold": {
+        "base": 600,
+        "total": 1200,
+        "sell": 840,
+        "purchasable": true
+      },
+      "stats": {
+        "moveSpeed": 45,
+        "armor": 25
+      },
+      "tags": [
+        "Armor",
+        "Boots"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6616",
+      "name": "フロー ウォーター スタッフ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6616.png",
+      "plaintext": "自身の回復効果とシールドが行動妨害効果を軽減し、移動速度が増加",
+      "description": "魔力 35 体力回復量とシールド量 10% 基本マナ自動回復 125% スキルヘイスト 10 急流 味方に体力回復効果またはシールドを付与すると、6秒間、 魔力が40 、 スキルヘイストが15 増加する。",
+      "gold": {
+        "base": 800,
+        "total": 2250,
+        "sell": 1575,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 35,
+        "healShieldPower": 10,
+        "manaRegenPercent": 125,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "SpellDamage",
+        "ManaRegen",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3110",
+      "name": "フローズン ハート",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3110.png",
+      "plaintext": "物理防御がかなり上昇し、敵の攻撃速度を低下させる",
+      "description": "物理防御 75 マナ 400 スキルヘイスト 20 冬の抱擁 周囲のチャンピオンの 攻撃速度 を 20% 低下させる。",
+      "gold": {
+        "base": 600,
+        "total": 2500,
+        "sell": 1750,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 400,
+        "armor": 75,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "Armor",
+        "Mana",
+        "Aura",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "2525",
+      "name": "プロトプラズム ハーネス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2525.png",
+      "plaintext": "",
+      "description": "体力 600 スキルヘイスト 20 ライフライン (0秒) ダメージを受け、そのダメージにより体力が最大値の30%未満になる場合、5秒間、 最大体力を0 獲得し、その効果時間をかけて 体力が0 回復する。体力回復中は、サイズが15%、移動速度が10%、行動妨害耐性が25%増加する。",
+      "gold": {
+        "base": 900,
+        "total": 2600,
+        "sell": 1820,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 600,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "Health",
+        "NonbootsMovement",
+        "Tenacity",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "行動妨害耐性",
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6698",
+      "name": "プロフェイン ハイドラ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6698.png",
+      "plaintext": "",
+      "description": "攻撃力 55 脅威 18 スキルヘイスト 10 なぎ払い 通常攻撃が周囲の敵にも 物理ダメージ を与える。 異端の斬撃 周囲に 物理ダメージ を与える。",
+      "gold": {
+        "base": 313,
+        "total": 2850,
+        "sell": 1995,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "lethality": 18,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Damage",
+        "Active",
+        "CooldownReduction",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "2523",
+      "name": "ヘクスオプティックC44",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2523.png",
+      "plaintext": "",
+      "description": "攻撃力 55 クリティカル率 25% ズーム 敵との距離に応じて、通常攻撃が与えるダメージが最大10%増加する(射程500で最大ダメージ)。 アーケインエイム 直前の3秒以内にダメージを与えていたチャンピオンが倒されると、8秒間、射程が100増加する。",
+      "gold": {
+        "base": 275,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 55
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3146",
+      "name": "ヘクステック ガンブレード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3146.png",
+      "plaintext": "攻撃力と魔力が上昇し、発動で対象にスロウを付与",
+      "description": "魔力 80 攻撃力 40 オムニヴァンプ 10% 発動効果 (0秒) ライトニングボルト 対象の敵チャンピオンに電撃を浴びせて0の魔法ダメージを与え、1.5秒間25%のスロウ効果を付与する。",
+      "gold": {
+        "base": 600,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 80,
+        "ad": 40,
+        "omnivamp": 10
+      },
+      "tags": [
+        "Damage",
+        "LifeSteal",
+        "SpellDamage",
+        "Active",
+        "SpellVamp"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "3152",
+      "name": "ヘクステック ロケットベルト",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3152.png",
+      "plaintext": "発動で前方にダッシュして火の矢を放つ",
+      "description": "魔力 60 体力 350 スキルヘイスト 10 超音速 指定方向にダッシュして複数の魔弾を放ち、 魔法ダメージ を与える。",
+      "gold": {
+        "base": 350,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "ap": 60,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "Active",
+        "CooldownReduction",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6620",
+      "name": "ヘリアの残響",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6620.png",
+      "plaintext": "体力が低下した敵にダメージを与えると呪いの爆発が発生して、周囲の敵にダメージとスロウ効果を付与",
+      "description": "魔力 35 体力 200 スキルヘイスト 20 基本マナ自動回復 125% ソウルサイフォン チャンピオンに対する軽減前の与ダメージの30%をソウルチャージとして獲得する。味方に体力回復効果またはシールドを付与すると、 ソウルチャージ をすべて消費して 体力 を回復する。",
+      "gold": {
+        "base": 500,
+        "total": 2200,
+        "sell": 1540,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 200,
+        "ap": 35,
+        "abilityHaste": 20,
+        "manaRegenPercent": 125
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "ManaRegen",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "4628",
+      "name": "ホライゾン フォーカス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4628.png",
+      "plaintext": "チャンピオンを移動不能にした際に雷で攻撃",
+      "description": "魔力 75 スキルヘイスト 25 ハイパーショット 射程600以上でチャンピオンにスキルダメージを与えると、そのチャンピオンを6秒間 可視化 する。 フォーカス 「ハイパーショット」 を発動させると、対象から1400ユニット以内にいる他のすべての敵チャンピオンを3秒間 可視化 する。",
+      "gold": {
+        "base": 600,
+        "total": 2700,
+        "sell": 1890,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 75,
+        "abilityHaste": 25
+      },
+      "tags": [
+        "SpellDamage",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6699",
+      "name": "ボルテイク サイクロソード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6699.png",
+      "plaintext": "",
+      "description": "攻撃力 55 脅威 10 スキルヘイスト 10 刺激 スキルで敵チャンピオンにダメージを与えると、準備が完了していれば エネルギー充填効果 が発動する。 ファーマメント エネルギー充填状態の通常攻撃 が 対象の現在体力の一定割合にあたる追加物理ダメージ を与え、4秒間、 脅威 が増加する。",
+      "gold": {
+        "base": 963,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "lethality": 10,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "Damage",
+        "Active",
+        "CooldownReduction",
+        "ArmorPenetration",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "物理防御貫通",
+        "最大体力比例ダメージ"
+      ]
+    },
+    {
+      "id": "6664",
+      "name": "ホロウ レディアンス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6664.png",
+      "plaintext": "敵に移動不能効果を与えるとシールドを獲得。発動すると相手に向かう際の移動速度が増加。",
+      "description": "体力 400 魔法防御 40 スキルヘイスト 10 基本体力自動回復 100% 猛火 ダメージを受けるか与えると、3秒間、周囲の敵に毎秒 魔法ダメージ を与える。 荒涼 敵をキルすると、その周囲に 魔法ダメージ を与える。",
+      "gold": {
+        "base": 650,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 40,
+        "hp": 400,
+        "abilityHaste": 10,
+        "hpRegenPercent": 100
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "HealthRegen",
+        "Aura",
+        "MagicResist",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3139",
+      "name": "マーキュリアル シミター",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3139.png",
+      "plaintext": "発動で行動妨害系のデバフを無効化し、移動速度がかなり増加",
+      "description": "攻撃力 50 魔法防御 35 ライフ スティール 10% 発動効果 水銀 すべての行動妨害系デバフ( ノックアップ を除く)を除去し、移動速度が増加する。",
+      "gold": {
+        "base": 125,
+        "total": 3200,
+        "sell": 2240,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 35,
+        "ad": 50,
+        "lifesteal": 10
+      },
+      "tags": [
+        "SpellBlock",
+        "Damage",
+        "LifeSteal",
+        "Active",
+        "NonbootsMovement",
+        "Tenacity"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "行動妨害解除(QSS/ミカエル)",
+        "移動速度増加",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "3111",
+      "name": "マーキュリー ブーツ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3111.png",
+      "plaintext": "移動速度が上昇し、行動阻害の効果時間を短縮",
+      "description": "魔法防御 20 移動速度 45 行動妨害耐性 30%",
+      "gold": {
+        "base": 550,
+        "total": 1250,
+        "sell": 875,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 20,
+        "moveSpeed": 45,
+        "tenacity": 30
+      },
+      "tags": [
+        "Boots",
+        "SpellBlock",
+        "Tenacity"
+      ],
+      "category": "boots",
+      "effectTags": [
+        "行動妨害耐性",
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3004",
+      "name": "マナムネ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3004.png",
+      "plaintext": "最大マナを基に攻撃力が上昇",
+      "description": "攻撃力 35 マナ 500 スキルヘイスト 15 畏怖 追加で 0の攻撃力 を獲得する。 マナフロー (8秒、最大4チャージ) 通常攻撃とスキルが命中すると 最大マナが3 (相手がチャンピオンの場合は2倍)増加する。 最大マナが360 になると、 「ムラマナ」 に変化する。",
+      "gold": {
+        "base": 1100,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 500,
+        "ad": 35,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Damage",
+        "Mana",
+        "CooldownReduction",
+        "OnHit",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3118",
+      "name": "マリグナンス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3118.png",
+      "plaintext": "1人の味方とパートナーになってお互いを守る",
+      "description": "魔力 90 マナ 600 スキルヘイスト 15 嘲り 20のアルティメットスキルヘイストを獲得する。 憎悪の霧 アルティメットスキルでチャンピオンにダメージを与えると、対象の足元の地面が燃え上がり、3秒間、毎秒 の魔法ダメージ を与えて、対象の 魔法防御を 低下させる。",
+      "gold": {
+        "base": 650,
+        "total": 2700,
+        "sell": 1890,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 600,
+        "ap": 90,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "SpellDamage",
+        "Mana",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3156",
+      "name": "マルモティウスの胃袋",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3156.png",
+      "plaintext": "体力低下時に追加物理ダメージを付与",
+      "description": "攻撃力 60 スキルヘイスト 15 魔法防御 40 ライフライン 魔法ダメージを受け、そのダメージにより体力が最大値の30%未満になる場合、3秒間 魔法ダメージを防ぐシールド を得て、戦闘終了まで オムニヴァンプが10% 増加する。",
+      "gold": {
+        "base": 750,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 40,
+        "ad": 60,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "SpellBlock",
+        "Damage",
+        "LifeSteal",
+        "SpellVamp",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "3222",
+      "name": "ミカエルの祝福",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3222.png",
+      "plaintext": "発動で味方チャンピオンのすべての行動妨害効果を無効化",
+      "description": "体力 250 基本マナ自動回復 100% 体力回復量とシールド量 12% スキルヘイスト 15 浄化 味方チャンピオンから ノックアップ と サプレッション 以外のすべての行動妨害系デバフを除去し、 体力を100 - 250 回復させる。",
+      "gold": {
+        "base": 900,
+        "total": 2300,
+        "sell": 1610,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 250,
+        "manaRegenPercent": 100,
+        "healShieldPower": 12,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "ManaRegen",
+        "Active",
+        "CooldownReduction",
+        "Tenacity",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "行動妨害解除(QSS/ミカエル)"
+      ]
+    },
+    {
+      "id": "6617",
+      "name": "ムーンストーンの再生",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6617.png",
+      "plaintext": "自身の回復効果とシールドのクールダウンが短縮されて、体力の低下した味方への効果が増加",
+      "description": "魔力 25 体力 200 スキルヘイスト 20 基本マナ自動回復 125% 星明りの恩寵 味方への体力回復またはシールド効果が、別の味方1体(自身を除く)に連鎖する。連鎖による 体力回復量は元の値の30% 、 シールド耐久値は元の値の35% となる。",
+      "gold": {
+        "base": 500,
+        "total": 2200,
+        "sell": 1540,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 200,
+        "ap": 25,
+        "abilityHaste": 20,
+        "manaRegenPercent": 125
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "ManaRegen",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3033",
+      "name": "モータル リマインダー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3033.png",
+      "plaintext": "体力回復と物理防御の高い敵を打倒する",
+      "description": "攻撃力 35 物理防御貫通 30% クリティカル率 25% 重傷 敵チャンピオンに物理ダメージを与えると、3秒間 40%の「負傷」 を付与する。",
+      "gold": {
+        "base": 150,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "ad": 35,
+        "armorPenPercent": 30
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "重傷",
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "3165",
+      "name": "モレロノミコン",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3165.png",
+      "plaintext": "魔法ダメージが増加",
+      "description": "魔力 75 体力 350 スキルヘイスト 15 重傷 チャンピオンに 魔法ダメージ を与えると、3秒間 40%の「負傷」 を付与する。",
+      "gold": {
+        "base": 400,
+        "total": 2850,
+        "sell": 1995,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "ap": 75,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "重傷"
+      ]
+    },
+    {
+      "id": "3032",
+      "name": "ユン・タル ワイルドアロー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3032.png",
+      "plaintext": "",
+      "description": "攻撃力 50 攻撃速度 45% クリティカル率 0% 訓練を積めば脅威となる 通常攻撃時にクリティカル率が恒久的に増加する(最大25%まで)。 疾風 敵チャンピオンに通常攻撃を行うと、6秒間、攻撃速度が30%増加する(クールダウン30秒)。 通常攻撃でこのクールダウンが1秒短縮され、クリティカルの場合は2秒短縮される。",
+      "gold": {
+        "base": 750,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 50,
+        "attackSpeed": 45
+      },
+      "tags": [
+        "Damage",
+        "CriticalStrike",
+        "AttackSpeed"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6653",
+      "name": "ライアンドリーの仮面",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6653.png",
+      "plaintext": "戦闘でチャージされ、特に耐久力の高い敵に対して高い継続ダメージを与える",
+      "description": "魔力 60 体力 300 苦悶 ダメージスキルが敵を燃やし、3秒間、 最大体力の2%の魔法ダメージ を毎秒与える。 重苦 敵チャンピオンと戦闘状態の間、与えるダメージが毎秒2%(最大6%)増加する。",
+      "gold": {
+        "base": 800,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 300,
+        "ap": 60
+      },
+      "tags": [
+        "Health",
+        "SpellDamage"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "最大体力比例ダメージ"
+      ]
+    },
+    {
+      "id": "3074",
+      "name": "ラヴァナス ハイドラ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3074.png",
+      "plaintext": "近接攻撃で周囲の敵にダメージを与え、体力が回復",
+      "description": "攻撃力 65 スキルヘイスト 15 ライフ スティール 12% なぎ払い 通常攻撃が周囲の敵にも 物理ダメージ を与える。 貪欲な三日月 周囲の敵に の物理ダメージ を与える。 自身のライフスティールは、このダメージに適用される。",
+      "gold": {
+        "base": 150,
+        "total": 3300,
+        "sell": 2310,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 65,
+        "lifesteal": 12,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Damage",
+        "LifeSteal",
+        "CooldownReduction",
+        "OnHit",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "3089",
+      "name": "ラバドン デスキャップ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3089.png",
+      "plaintext": "魔力が大きく上昇",
+      "description": "魔力 130 マジカルオーパス 合計 魔力を30% 増加させる。",
+      "gold": {
+        "base": 1100,
+        "total": 3500,
+        "sell": 2450,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 130
+      },
+      "tags": [
+        "SpellDamage"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3094",
+      "name": "ラピッド ファイアキャノン",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3094.png",
+      "plaintext": "移動によってチャージが溜まり、解放時に砲撃を放つ",
+      "description": "攻撃速度 35% クリティカル率 25% 移動速度 4% 心眼 エネルギー充填状態の通常攻撃 が 40の追加魔法ダメージ を与え、その射程距離が35%増加する。",
+      "gold": {
+        "base": 850,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "attackSpeed": 35,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "CriticalStrike",
+        "AttackSpeed",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3143",
+      "name": "ランデュイン オーメン",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3143.png",
+      "plaintext": "防御力が大幅に上昇し、発動で周辺の敵にスロウを付与",
+      "description": "体力 350 物理防御 75 耐性 受けるクリティカルダメージが30%軽減される。 卑下 周囲の敵に2秒間、70%の スロウ効果 を付与する。",
+      "gold": {
+        "base": 800,
+        "total": 2700,
+        "sell": 1890,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "armor": 75
+      },
+      "tags": [
+        "Health",
+        "Armor",
+        "Active",
+        "Slow"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー"
+      ]
+    },
+    {
+      "id": "3116",
+      "name": "リーライ クリスタル セプター",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3116.png",
+      "plaintext": "スキルによる攻撃で敵にスロウを付与",
+      "description": "魔力 65 体力 400 ライムフロスト 攻撃スキルが、敵に1秒間30%の スロウ効果 を与える。",
+      "gold": {
+        "base": 450,
+        "total": 2600,
+        "sell": 1820,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 400,
+        "ap": 65
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "Slow"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー"
+      ]
+    },
+    {
+      "id": "3100",
+      "name": "リッチ ベイン",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3100.png",
+      "plaintext": "スキル使用後の次の攻撃に追加ダメージ付与",
+      "description": "魔力 100 移動速度 6% スキルヘイスト 10 追撃 スキル使用後、次の通常攻撃で 追加魔法ダメージ 通常攻撃時効果 を与える。",
+      "gold": {
+        "base": 250,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 100,
+        "moveSpeedPercent": 6,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "SpellDamage",
+        "OnHit",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3107",
+      "name": "リデンプション",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3107.png",
+      "plaintext": "発動で範囲内の味方を回復して敵にダメージを与える",
+      "description": "魔力 30 スキルヘイスト 15 基本マナ自動回復 100% 体力回復量とシールド量 10% 介入 2.5秒後に味方ユニットの 体力を150 - 350 回復し、敵チャンピオンに 最大体力の10%の確定ダメージ を与える。",
+      "gold": {
+        "base": 850,
+        "total": 2300,
+        "sell": 1610,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 30,
+        "abilityHaste": 15,
+        "manaRegenPercent": 100,
+        "healShieldPower": 10
+      },
+      "tags": [
+        "SpellDamage",
+        "ManaRegen",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "最大体力比例ダメージ"
+      ]
+    },
+    {
+      "id": "4633",
+      "name": "リフトメーカー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4633.png",
+      "plaintext": "",
+      "description": "魔力 70 体力 350 スキルヘイスト 15 ヴォイドの邪念 敵チャンピオンとの戦闘中、自身の与えるダメージが毎秒2%増加する(最大8%)。効果が最大になっている間は オムニヴァンプ が増加する。 ヴォイドの浸食 増加体力 の2%にあたる 魔力 を獲得する。",
+      "gold": {
+        "base": 950,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 350,
+        "ap": 70,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "SpellDamage",
+        "CooldownReduction",
+        "SpellVamp"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "3153",
+      "name": "ルインドキング ブレード",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3153.png",
+      "plaintext": "対象の体力を元にしたダメージを与え、移動速度を吸収",
+      "description": "攻撃力 40 攻撃速度 25% ライフ スティール 10% ミストエッジ 通常攻撃が敵の現在体力の 一定割合 にあたる 追加物理ダメージ 通常攻撃時効果 を与える。 引き裂く影 チャンピオンに3回通常攻撃を行うと、対象に1秒間、30%の スロウ効果 を与える。",
+      "gold": {
+        "base": 725,
+        "total": 3200,
+        "sell": 2240,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 40,
+        "attackSpeed": 25,
+        "lifesteal": 10
+      },
+      "tags": [
+        "Damage",
+        "AttackSpeed",
+        "LifeSteal",
+        "Slow",
+        "OnHit"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "スロー",
+        "最大体力比例ダメージ",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "6655",
+      "name": "ルーデン エコー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6655.png",
+      "plaintext": "バーストダメージが大幅に増加、耐久力の低い敵に効果的",
+      "description": "魔力 100 マナ 600 スキルヘイスト 10 エコー ダメージスキルが6発のエコーを放ち、対象と周囲の敵に 追加魔法ダメージ を与える。残りのエコーはメインの対象に向かって放たれ、20%のダメージを与える。",
+      "gold": {
+        "base": 450,
+        "total": 2750,
+        "sell": 1925,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 600,
+        "ap": 100,
+        "abilityHaste": 10
+      },
+      "tags": [
+        "SpellDamage",
+        "Mana",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3085",
+      "name": "ルナーン ハリケーン",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3085.png",
+      "plaintext": "遠隔の通常攻撃で周辺の敵に対し2本の矢を射出",
+      "description": "攻撃速度 40% クリティカル率 25% 移動速度 5% 連撃の風 炎の矢を放ち、対象の近くにいる敵2体を追加で攻撃する。 矢はそれぞれ、 の物理ダメージ と 通常攻撃時効果 を与える。",
+      "gold": {
+        "base": 850,
+        "total": 2650,
+        "sell": 1855,
+        "purchasable": true
+      },
+      "stats": {
+        "crit": 25,
+        "attackSpeed": 40,
+        "moveSpeedPercent": 5
+      },
+      "tags": [
+        "CriticalStrike",
+        "AttackSpeed",
+        "OnHit",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "6657",
+      "name": "ロッド オブ エイジス",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6657.png",
+      "plaintext": "",
+      "description": "魔力 45 体力 350 マナ 500 時空の超越者 このアイテムの付与ステータスは、60秒ごとに 体力が10 、 マナが30 、 魔力が3 ずつ増加する。この効果は10回までスタックする。最大スタックになると、チャンピオンレベルが1増加する。 久遠 チャンピオンからダメージを受けると、ダメージの 10% を マナ として回復する。 スキルを発動すると消費したマナの 25%分の体力 を回復する。",
+      "gold": {
+        "base": 450,
+        "total": 2600,
+        "sell": 1820,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 500,
+        "hp": 350,
+        "ap": 45
+      },
+      "tags": [
+        "Health",
+        "HealthRegen",
+        "SpellDamage",
+        "Mana",
+        "ManaRegen"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3083",
+      "name": "ワーモグ アーマー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3083.png",
+      "plaintext": "大量の体力と体力自動回復を付与",
+      "description": "体力 1000 基本体力自動回復 100% ワーモグの心臓 自身の増加体力が2000以上で、8秒間ダメージを受けずにいると、毎秒 0 の体力を回復する。 ワーモグの活力 自身のアイテム体力の12%にあたる追加体力を獲得する( 0 )。",
+      "gold": {
+        "base": 500,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 1000,
+        "hpRegenPercent": 100
+      },
+      "tags": [
+        "Health",
+        "HealthRegen"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "2510",
+      "name": "黄昏と暁",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2510.png",
+      "plaintext": "",
+      "description": "体力 300 魔力 60 スキルヘイスト 20 攻撃速度 20% 追撃 (0秒) スキル使用後、次の通常攻撃で 0の追加魔法ダメージ を与え、 体力を0 通常攻撃時効果 回復し、1回追加で 通常攻撃時効果 を適用する。",
+      "gold": {
+        "base": 300,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 300,
+        "ap": 60,
+        "attackSpeed": 20,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "Health",
+        "AttackSpeed",
+        "SpellDamage",
+        "OnHit",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3109",
+      "name": "騎士の誓い",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3109.png",
+      "plaintext": "1人の味方とパートナーになってお互いを守る",
+      "description": "体力 200 物理防御 40 スキルヘイスト 10 基本体力自動回復 100% 犠牲 味方の 同志 が近くにいる間は、その味方が受けるダメージの14%を代わりに受け、また 同志 がチャンピオンに与えたダメージの 12%にあたる体力 を回復する。 誓約 (0秒) 味方を 同志 に指定する。",
+      "gold": {
+        "base": 400,
+        "total": 2300,
+        "sell": 1610,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 200,
+        "armor": 40,
+        "abilityHaste": 10,
+        "hpRegenPercent": 100
+      },
+      "tags": [
+        "Health",
+        "HealthRegen",
+        "Armor",
+        "Aura",
+        "Active",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "2503",
+      "name": "黒炎のトーチ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2503.png",
+      "plaintext": "",
+      "description": "魔力 80 マナ 600 スキルヘイスト 20 悪意の炎 ダメージスキルが3秒間、 の追加魔法ダメージ を与える。 黒炎 「悪意の炎」 の影響を受けた敵チャンピオン、エピックモンスター、大型モンスター1体ごとに、 魔力が4% 増加する。",
+      "gold": {
+        "base": 700,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 600,
+        "ap": 80,
+        "abilityHaste": 20
+      },
+      "tags": [
+        "SpellDamage",
+        "Mana",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "4401",
+      "name": "自然の力",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4401.png",
+      "plaintext": "移動速度、魔法防御、最大体力自動回復",
+      "description": "体力 400 魔法防御 55 移動速度 4% 毅然 チャンピオンから魔法ダメージを8回受けると、 魔法防御が70 、 移動速度が6% 増加する。",
+      "gold": {
+        "base": 750,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 55,
+        "hp": 400,
+        "moveSpeedPercent": 4
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "NonbootsMovement"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "3073",
+      "name": "実験的ヘクスプレート",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3073.png",
+      "plaintext": "マナ消費時に最大マナが上昇",
+      "description": "攻撃力 40 攻撃速度 20% 体力 450 ヘクスチャージ アルティメットスキルヘイストが30増加する。 オーバードライブ アルティメットスキル発動から8秒間、 攻撃速度が0% 、 移動速度が0% 増加する。",
+      "gold": {
+        "base": 500,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 450,
+        "ad": 40,
+        "attackSpeed": 20
+      },
+      "tags": [
+        "Health",
+        "Damage",
+        "AttackSpeed",
+        "CooldownReduction",
+        "NonbootsMovement",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加"
+      ]
+    },
+    {
+      "id": "2517",
+      "name": "終わりなき飢え",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2517.png",
+      "plaintext": "",
+      "description": "攻撃力 65 オムニヴァンプ 5% 行動妨害耐性 20% 大飢饉 増加攻撃力に応じてスキルヘイストを獲得する。 宴 直前にダメージを与えていたチャンピオンが倒されると、しばらくの間オムニヴァンプが増加する。",
+      "gold": {
+        "base": 825,
+        "total": 3100,
+        "sell": 2170,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 65,
+        "omnivamp": 5,
+        "tenacity": 20
+      },
+      "tags": [
+        "Damage",
+        "LifeSteal",
+        "SpellVamp",
+        "Tenacity",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "行動妨害耐性",
+        "ライフスティール/オムニヴァンプ"
+      ]
+    },
+    {
+      "id": "2502",
+      "name": "終わりなき絶望",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2502.png",
+      "plaintext": "",
+      "description": "体力 400 物理防御 50 スキルヘイスト 15 苦辛 チャンピオンとの戦闘中は、4秒ごとに周囲の敵チャンピオンに 魔法ダメージ を与え、与えたダメージの 250%にあたる体力 を回復する。",
+      "gold": {
+        "base": 800,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 400,
+        "armor": 50,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "Armor",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3084",
+      "name": "心の鋼",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3084.png",
+      "plaintext": "キルまたはアシスト時に体力を回復",
+      "description": "体力 900 基本体力自動回復 100% 巨人の食欲 対象ごとに(0秒) 数秒間、敵チャンピオンの近くにいると、その対象に行う次の通常攻撃が 70 + 最大体力の6% の 追加物理ダメージ を与え、自身は 最大体力 がそのダメージの 10% 増加する。 ゴライアス 最大体力1000 ごとに、サイズが3%増加する(最大30%)。",
+      "gold": {
+        "base": 400,
+        "total": 3000,
+        "sell": 2100,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 900,
+        "hpRegenPercent": 100
+      },
+      "tags": [
+        "Health",
+        "HealthRegen"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "最大体力比例ダメージ"
+      ]
+    },
+    {
+      "id": "6692",
+      "name": "赤月の刃",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6692.png",
+      "plaintext": "",
+      "description": "攻撃力 60 スキルヘイスト 15 沈まぬ月 2秒以内に2つの異なる通常攻撃またはスキルをチャンピオンに命中させると2秒間、 シールド を獲得する。",
+      "gold": {
+        "base": 625,
+        "total": 2900,
+        "sell": 2030,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 60,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Damage",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド付与"
+      ]
+    },
+    {
+      "id": "4005",
+      "name": "帝国の指令",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/4005.png",
+      "plaintext": "被ダメージを先送り",
+      "description": "魔力 60 スキルヘイスト 15 基本マナ自動回復 150% 制御 移動不能効果 を持つスキルが20のスキルヘイストを獲得する。 指令 敵チャンピオンに 移動不能効果 を与えると、その敵を4秒間、7%の 「弱点」 でマークする。",
+      "gold": {
+        "base": 700,
+        "total": 2400,
+        "sell": 1680,
+        "purchasable": true
+      },
+      "stats": {
+        "ap": 60,
+        "abilityHaste": 15,
+        "manaRegenPercent": 150
+      },
+      "tags": [
+        "SpellDamage",
+        "ManaRegen",
+        "CooldownReduction",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3119",
+      "name": "冬の訪れ",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3119.png",
+      "plaintext": "",
+      "description": "体力 550 マナ 500 スキルヘイスト 15 畏怖 0の体力 を獲得する。 マナフロー (8秒、最大4チャージ) 通常攻撃とスキルが命中すると 最大マナが3 (チャンピオンに対しては2倍)増加する。 最大マナが360 になると、 「フィンブルウィンター」 に変化する。",
+      "gold": {
+        "base": 300,
+        "total": 2400,
+        "sell": 1680,
+        "purchasable": true
+      },
+      "stats": {
+        "mana": 500,
+        "hp": 550,
+        "abilityHaste": 15
+      },
+      "tags": [
+        "Health",
+        "Mana",
+        "AbilityHaste"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6695",
+      "name": "毒蛇の牙",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6695.png",
+      "plaintext": "",
+      "description": "攻撃力 55 脅威 15 盾崩し 敵チャンピオンにダメージを与えると3秒間、対象が獲得するシールドの耐久値を0%低下させる。 対象がまだ 「盾崩し」 の効果を受けていなかった場合は、対象が受けているすべてのシールドの耐久値を0%低下させる。",
+      "gold": {
+        "base": 625,
+        "total": 2500,
+        "sell": 1750,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "lethality": 15
+      },
+      "tags": [
+        "Damage",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "シールド破壊",
+        "物理防御貫通"
+      ]
+    },
+    {
+      "id": "2501",
+      "name": "覇王のブラッドメイル",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/2501.png",
+      "plaintext": "",
+      "description": "攻撃力 40 体力 550 暴君 増加体力 の2.5%を 攻撃力 として獲得する。 報復 減少体力の割合に応じて、 攻撃力 が最大10%まで増加する。",
+      "gold": {
+        "base": 1000,
+        "total": 3300,
+        "sell": 2310,
+        "purchasable": true
+      },
+      "stats": {
+        "hp": 550,
+        "ad": 40
+      },
+      "tags": [
+        "Health",
+        "Damage"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "6665",
+      "name": "変幻自在のジャック＝ショー",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/6665.png",
+      "plaintext": "",
+      "description": "体力 350 物理防御 45 魔法防御 45 強靭なるヴォイドの子ら チャンピオンとの戦闘を開始してから5秒後に、戦闘終了まで 物理防御 と 魔法防御 が30%増加する。",
+      "gold": {
+        "base": 650,
+        "total": 3200,
+        "sell": 2240,
+        "purchasable": true
+      },
+      "stats": {
+        "mr": 45,
+        "hp": 350,
+        "armor": 45
+      },
+      "tags": [
+        "Health",
+        "SpellBlock",
+        "Armor",
+        "MagicResist"
+      ],
+      "category": "completed",
+      "effectTags": []
+    },
+    {
+      "id": "3142",
+      "name": "妖夢の霊剣",
+      "iconUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/item/3142.png",
+      "plaintext": "発動で移動速度が大幅に上昇",
+      "description": "攻撃力 55 脅威 18 移動速度 4% 幽鬼 非戦闘時に 移動速度が0 増加する。 幽霊の歩み 0秒間、 移動速度が 増加して ゴースト化 する。",
+      "gold": {
+        "base": 675,
+        "total": 2800,
+        "sell": 1960,
+        "purchasable": true
+      },
+      "stats": {
+        "ad": 55,
+        "moveSpeedPercent": 4,
+        "lethality": 18
+      },
+      "tags": [
+        "Damage",
+        "Active",
+        "NonbootsMovement",
+        "ArmorPenetration"
+      ],
+      "category": "completed",
+      "effectTags": [
+        "移動速度増加",
+        "物理防御貫通"
+      ]
+    }
+  ]
+}
