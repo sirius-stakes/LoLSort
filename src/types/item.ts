@@ -61,7 +61,7 @@ export interface ItemData {
   stats: Record<string, number>
   /** Data Dragon 標準タグ */
   tags: string[]
-  /** 完成品アイテムかティア2ブーツか */
+  /** 通常アイテムかティア2ブーツか */
   category: ItemCategory
   /** 説明文・ステータスから抽出した独自効果タグ */
   effectTags: string[]

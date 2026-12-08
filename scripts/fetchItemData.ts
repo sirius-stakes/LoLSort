@@ -99,12 +99,40 @@ function decodeEntities(input: string): string {
     .replace(/&apos;/g, "'")
 }
 
-function cleanHtml(input = ''): string {
+/**
+ * Data Dragon の説明文に含まれる `<scaleXxx>...</scaleXxx>` タグを、
+ * 人間が読みやすいスケーリング種別ラベルに置き換える。
+ * 単純にタグを削除すると「Lv比例」「AD比例」などの情報が失われるため、
+ * タグ全体を短いラベルに変換する。
+ */
+const SCALE_TAG_LABELS: Record<string, string> = {
+  level: 'Lv比例',
+  ad: 'AD比例',
+  ap: 'AP比例',
+  health: 'HP比例',
+  armor: '防御力比例',
+  mr: '防御力比例',
+  mana: 'マナ比例',
+}
+
+function replaceScaleTags(input: string): string {
+  return input.replace(
+    /<scale([a-z]*)\b[^>]*>[\s\S]*?<\/scale\1\s*>/gi,
+    (_match, type: string) =>
+      `[${SCALE_TAG_LABELS[type.toLowerCase()] ?? 'ステータス比例'}]`,
+  )
+}
+
+function stripHtml(input = ''): string {
   return decodeEntities(input)
     .replace(/<br\s*\/?>/gi, ' ')
     .replace(/<[^>]*>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
+}
+
+function cleanHtml(input = ''): string {
+  return stripHtml(replaceScaleTags(decodeEntities(input)))
 }
 
 /* ------------------------------------------------------------------ */
@@ -229,8 +257,9 @@ function parseDescriptionStats(rawDescription: string): Record<string, number> {
 
   for (const block of rawDescription.matchAll(/<stats>([\s\S]*?)<\/stats>/gi)) {
     for (const segment of block[1].split(/<br\s*\/?>/i)) {
-      const text = cleanHtml(segment)
-      const match = text.match(/^(.+?)\s*(-?\d+(?:\.\d+)?)\s*(%)?$/)
+      const text = cleanHtml(segment).replaceAll('％', '%')
+      // 値の先頭に + が付くケース（例: 「攻撃力 +10」）にも対応する。
+      const match = text.match(/^(.+?)\s*([+-]?\d+(?:\.\d+)?)\s*(%)?$/)
       if (!match) continue
 
       const label = match[1].replace(/\s+/g, '')
@@ -488,9 +517,13 @@ function buildItems(
 
     if (!category) continue
 
-    const description = cleanHtml(String(rawItem.description ?? ''))
+    const rawDescription = String(rawItem.description ?? '')
+    const description = cleanHtml(rawDescription)
     const plaintext = cleanHtml(String(rawItem.plaintext ?? ''))
     const stats = buildStats(rawItem)
+    // 効果タグはスケーリングラベル変換前のテキストから抽出する。
+    // `<scaleArmor>物理防御貫通</scaleArmor>` のような内側の語を失わないため。
+    const effectDescription = stripHtml(rawDescription)
 
     items.push({
       id,
@@ -507,7 +540,7 @@ function buildItems(
       stats,
       tags,
       category,
-      effectTags: extractEffectTags(description, stats),
+      effectTags: extractEffectTags(effectDescription, stats),
     })
   }
 

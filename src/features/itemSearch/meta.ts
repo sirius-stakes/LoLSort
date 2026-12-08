@@ -20,15 +20,15 @@ export interface ItemCategoryMeta {
 export const ITEM_CATEGORY_META: Record<ItemCategoryFilter, ItemCategoryMeta> = {
   ALL: {
     label: 'すべて',
-    description: '完成品とティア2ブーツのすべて',
+    description: '通常アイテムとティア2ブーツのすべて',
     active:
       'border-[#C89B3C]/70 bg-[#C89B3C]/20 text-[#F5D793] shadow-[0_0_12px_rgba(200,155,60,0.12)]',
     badge: 'border-[#785A28]/50 bg-[#785A28]/15 text-[#E4C784]',
     dot: 'bg-[#C89B3C]',
   },
   completed: {
-    label: '完成品',
-    description: '合計2000G以上の完成品アイテム',
+    label: '通常アイテム',
+    description: '合計2000G以上の通常アイテム',
     active:
       'border-[#C89B3C]/70 bg-[#C89B3C]/20 text-[#F5D793] shadow-[0_0_12px_rgba(200,155,60,0.12)]',
     badge: 'border-[#C89B3C]/45 bg-[#C89B3C]/10 text-[#EBD49B]',
@@ -49,6 +49,13 @@ export const ITEM_CATEGORY_ORDER: ItemCategoryFilter[] = [
   'completed',
   'boots',
 ]
+
+/**
+ * アイコンに重ねる順位・種別バッジの共通スタイル。
+ * 背景絵柄と混ざらないよう不透明な濃紺にゴールド枠と影を付ける。
+ */
+export const ITEM_ICON_BADGE_CLASS =
+  'absolute -left-1.5 -top-1.5 z-10 grid h-5 min-w-5 place-items-center rounded-full border border-[#C89B3C] bg-[#091428] px-1 text-[10px] font-bold tabular-nums text-[#F0E6D2] shadow-md'
 
 /* ------------------------------------------------------------------ */
 /* 効果タグ                                                            */
@@ -355,6 +362,7 @@ export const ITEM_STAT_DISPLAY: ItemStatDisplayMeta[] = [
   { key: 'magicPen', label: '魔法貫通', tone: 'offense' },
   { key: 'magicPenPercent', label: '魔法貫通', tone: 'offense', percent: true },
   { key: 'mana', label: 'Mana', tone: 'utility' },
+  { key: 'manaRegen', label: 'Mana Regen', tone: 'utility' },
   {
     key: 'manaRegenPercent',
     label: 'Mana Regen',

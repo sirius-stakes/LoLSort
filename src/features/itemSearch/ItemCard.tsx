@@ -3,6 +3,7 @@ import type { ItemData, ItemEffectTag } from '../../types/item'
 import {
   ITEM_CATEGORY_META,
   ITEM_EFFECT_TAG_META,
+  ITEM_ICON_BADGE_CLASS,
   ITEM_STAT_DISPLAY,
   ITEM_STAT_TONE_STYLES,
   formatItemGold,
@@ -41,9 +42,7 @@ export function ItemCard({ item, index }: ItemCardProps) {
             }}
             className="h-16 w-16 rounded-xl border border-[#785A28]/60 bg-[#0A1428] object-cover shadow-[0_0_0_2px_rgba(1,10,19,0.9)]"
           />
-          <span
-            className={`absolute -bottom-1 -right-1 grid h-5 min-w-5 place-items-center rounded border px-1 text-[9px] font-bold ${category.badge}`}
-          >
+          <span className={ITEM_ICON_BADGE_CLASS}>
             {item.category === 'boots' ? 'B' : 'C'}
           </span>
         </div>

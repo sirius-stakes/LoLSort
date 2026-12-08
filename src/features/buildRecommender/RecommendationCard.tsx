@@ -3,6 +3,7 @@ import type { ItemRecommendationEntry } from '../../utils/itemRecommender'
 import {
   ITEM_CATEGORY_META,
   ITEM_EFFECT_TAG_META,
+  ITEM_ICON_BADGE_CLASS,
   ITEM_STAT_DISPLAY,
   ITEM_STAT_TONE_STYLES,
   formatItemGold,
@@ -67,11 +68,7 @@ export function RecommendationCard({
             }}
             className="h-14 w-14 rounded-xl border border-[#785A28]/60 bg-[#0A1428] object-cover shadow-[0_0_0_2px_rgba(1,10,19,0.9)]"
           />
-          <span
-            className={`absolute -bottom-1 -left-1 grid h-5 min-w-5 place-items-center rounded-full border px-1 text-[9px] font-bold tabular-nums ${meta.accent}`}
-          >
-            {rank}
-          </span>
+          <span className={ITEM_ICON_BADGE_CLASS}>{rank}</span>
         </div>
 
         <div className="min-w-0 flex-1">
