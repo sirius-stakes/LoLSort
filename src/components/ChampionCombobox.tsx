@@ -163,7 +163,7 @@ export function ChampionCombobox({
                 onChange={(event) => setQuery(event.target.value)}
                 placeholder="チャンピオン名で検索..."
                 aria-label={`${ariaLabel}（検索）`}
-                className="w-full rounded-lg border border-[#785A28]/50 bg-[#010A13]/80 py-2 pl-9 pr-9 text-xs text-[#F0E6D2] placeholder:text-[#A09B8C]/50 focus:border-[#C89B3C]/80 focus:outline-none focus:ring-1 focus:ring-[#C89B3C]/30"
+                className="w-full min-w-0 rounded-lg border border-[#785A28]/50 bg-[#010A13]/80 py-2 pl-9 pr-9 text-xs text-[#F0E6D2] placeholder:text-[#A09B8C]/50 focus:border-[#C89B3C]/80 focus:outline-none focus:ring-1 focus:ring-[#C89B3C]/30"
               />
               {query && (
                 <button

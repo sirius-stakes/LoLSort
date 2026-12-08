@@ -100,27 +100,43 @@ function decodeEntities(input: string): string {
 }
 
 /**
- * Data Dragon の説明文に含まれる `<scaleXxx>...</scaleXxx>` タグを、
- * 人間が読みやすいスケーリング種別ラベルに置き換える。
- * 単純にタグを削除すると「Lv比例」「AD比例」などの情報が失われるため、
- * タグ全体を短いラベルに変換する。
+ * Data Dragon の説明文に含まれる `<scaleXxx>...</scaleXxx>` タグを処理する。
+ *
+ * - ゼロやゼロ比率のプレースホルダー（`<scaleAD>0の攻撃力</scaleAD>` など）は
+ *   内容ごと除去する。
+ * - 効果の発動条件や倍率を説明する語句（「増加マナの1%」など）は残す。
  */
-const SCALE_TAG_LABELS: Record<string, string> = {
-  level: 'Lv比例',
-  ad: 'AD比例',
-  ap: 'AP比例',
-  health: 'HP比例',
-  armor: '防御力比例',
-  mr: '防御力比例',
-  mana: 'マナ比例',
+function cleanScaleTags(input: string): string {
+  return input.replace(
+    /<scale[a-z]*\b[^>]*>([\s\S]*?)<\/scale[a-z]*\b[^>]*>/gi,
+    (_, content: string) => {
+      const text = content.trim()
+      // ゼロプレースホルダー（0、0の、0%、0マナ など）を先頭から除去。
+      // ただし「360」のような通常の数値はそのまま残す。
+      return text.replace(/^[0０]+(?:の|%|％)?(?![0-9０])\s*/, '')
+    },
+  )
 }
 
-function replaceScaleTags(input: string): string {
-  return input.replace(
-    /<scale([a-z]*)\b[^>]*>[\s\S]*?<\/scale\1\s*>/gi,
-    (_match, type: string) =>
-      `[${SCALE_TAG_LABELS[type.toLowerCase()] ?? 'ステータス比例'}]`,
-  )
+/**
+ * ダメージ・回復・移動速度タグに含まれるゼロプレースホルダーを除去する。
+ * 例: `<magicDamage>0の魔法ダメージ</magicDamage>` → `魔法ダメージ`
+ */
+function cleanEffectValueTags(input: string): string {
+  return input
+    .replace(
+      /<(\/?)(?:magicDamage|physicalDamage|trueDamage|healing|shield|speed|attackSpeed|abilityPower|lifeSteal|OnHit|status|keyword)\b[^>]*>/gi,
+      '<$1effectValue>',
+    )
+    .replace(
+      /<effectValue>([^<]*?)(?<!\d)[0０]+(?:の|%|％)?(?!\d)([^<]*)<\/effectValue>/gi,
+      '<effectValue>$1$2</effectValue>',
+    )
+    .replace(/<effectValue>([^<]+)<\/effectValue>/gi, '$1')
+}
+
+function stripScaleTags(input: string): string {
+  return cleanScaleTags(cleanEffectValueTags(input))
 }
 
 function stripHtml(input = ''): string {
@@ -131,8 +147,115 @@ function stripHtml(input = ''): string {
     .trim()
 }
 
+function cleanInline(input = ''): string {
+  return decodeEntities(input)
+    .replace(/<[^>]*>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function formatSectionTitle(name: string, note: string): string {
+  const trimmedNote = note.trim()
+  if (!trimmedNote || trimmedNote === '（）' || trimmedNote === '()') return name
+
+  if (/^[（(].*[）)]$/.test(trimmedNote)) {
+    const inner = trimmedNote.slice(1, -1).trim()
+    return inner ? `${name}（${inner}）` : name
+  }
+
+  return `${name} ${trimmedNote}`
+}
+
+/**
+ * ゼロのプレースホルダー（スケーリングや未確定の数値）を取り除く。
+ * ただし「360」や「10%」のような通常の数値は残す。
+ */
+function cleanZeroPlaceholders(input: string): string {
+  return input
+    .replace(/(?<!\d)0[の％%](?!\d)/g, '')
+    .replace(
+      /(が|を|に|で|して|へ|から|ごとに|につき|だけ|ほど)\s*0[％%]?(?!\d)(?=\s*(?:増加|回復|獲得|低下|与え|軽減|上昇|加速|減少|変化|付与|奪う|与える|する))/g,
+      '$1',
+    )
+    .replace(/(?<!\d)0秒(?:間)?(?!\d)/g, '')
+}
+
 function cleanHtml(input = ''): string {
-  return stripHtml(replaceScaleTags(decodeEntities(input)))
+  return stripHtml(stripScaleTags(decodeEntities(input)))
+}
+
+/**
+ * 説明文から固有パッシブ・アクティブを抽出し、箇条書きに整形する。
+ *
+ * - `<stats>` ブロックはカード上のステータスバッジと重複するため除外する。
+ * - `<passive>` / `<active>` の見出しを「• 【効果名】説明文」の形式に変換する。
+ * - 文中で参照されている `「スコール」` などのパッシブ名は見出し扱いしない。
+ */
+function buildDescription(rawDescription: string): string {
+  const normalized = stripScaleTags(decodeEntities(rawDescription))
+    .replace(/<stats>[\s\S]*?<\/stats>/gi, '')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<li\b[^>]*>/gi, ' / ')
+
+  interface DescriptionSection {
+    name: string
+    note: string
+    body: string[]
+  }
+
+  const sections: DescriptionSection[] = []
+  const looseLines: string[] = []
+  let current: DescriptionSection | null = null
+
+  const flush = () => {
+    if (current) sections.push(current)
+    current = null
+  }
+
+  for (const rawLine of normalized.split('\n')) {
+    const line = rawLine.trim()
+    if (!line) continue
+
+    const heading = line.match(/^<(passive|active)>(.*?)<\/\1>(.*)$/i)
+    if (heading) {
+      const name = cleanZeroPlaceholders(cleanInline(heading[2]))
+      const note = cleanZeroPlaceholders(cleanInline(heading[3]))
+      // 文中参照（「スコール」など）は見出しではなく本文として扱う。
+      const isInlineReference = /^「.+」$/.test(name) && note.length > 0
+
+      if (!isInlineReference) {
+        flush()
+        current = { name, note, body: [] }
+        continue
+      }
+    }
+
+    const text = cleanZeroPlaceholders(cleanInline(line))
+    if (!text) continue
+
+    if (current) current.body.push(text)
+    else looseLines.push(text)
+  }
+
+  flush()
+
+  const bullets = sections
+    .map((section) => {
+      const body = section.body.join(' ').trim()
+      if (!body) return null
+
+      const title = formatSectionTitle(section.name, section.note)
+
+      return `• 【${title}】${body}`
+    })
+    .filter((line): line is string => Boolean(line))
+
+  if (bullets.length === 0) return looseLines.join(' ').trim()
+
+  const preface = looseLines.join(' ').trim()
+  if (preface) bullets.unshift(`• ${preface}`)
+
+  return bullets.join('\n')
 }
 
 /* ------------------------------------------------------------------ */
@@ -518,7 +641,7 @@ function buildItems(
     if (!category) continue
 
     const rawDescription = String(rawItem.description ?? '')
-    const description = cleanHtml(rawDescription)
+    const description = buildDescription(rawDescription)
     const plaintext = cleanHtml(String(rawItem.plaintext ?? ''))
     const stats = buildStats(rawItem)
     // 効果タグはスケーリングラベル変換前のテキストから抽出する。

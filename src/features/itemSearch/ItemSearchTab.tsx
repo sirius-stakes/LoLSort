@@ -147,7 +147,7 @@ export function ItemSearchTab({ isActive }: { isActive: boolean }) {
   return (
     <>
       <div className="lg:flex lg:items-start lg:gap-6">
-        <aside className="hidden w-[300px] shrink-0 lg:block">
+        <aside className="hidden w-[320px] shrink-0 lg:block xl:w-[340px]">
           <div className="rift-scroll sticky top-5 max-h-[calc(100vh-2.5rem)] overflow-y-auto rounded-xl border border-[#785A28]/30 bg-[#091428]/85 p-4 shadow-[0_20px_60px_rgba(0,0,0,0.35)] backdrop-blur">
             <div className="mb-4 flex items-center gap-2 border-b border-[#785A28]/25 pb-3">
               <SparkIcon className="h-3.5 w-3.5 text-[#C89B3C]" />
@@ -165,15 +165,15 @@ export function ItemSearchTab({ isActive }: { isActive: boolean }) {
         <section className="min-w-0 flex-1">
           <div className="sticky top-0 z-30 -mx-4 mb-4 border-b border-[#785A28]/25 bg-[#010A13]/90 px-4 py-3 backdrop-blur-md sm:-mx-6 sm:px-6 lg:hidden">
             <div className="flex items-center gap-2">
-              <div className="relative flex-1">
+              <div className="relative min-w-0 flex-1">
                 <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#C89B3C]/80" />
                 <input
                   type="text"
                   value={filters.search}
                   onChange={(event) => setSearch(event.target.value)}
-                  placeholder="アイテム名、説明文で検索..."
+                  placeholder="アイテムを検索..."
                   aria-label="アイテム検索"
-                  className="w-full rounded-lg border border-[#785A28]/50 bg-[#091428] py-2.5 pl-9 pr-9 text-xs text-[#F0E6D2] placeholder:text-[#A09B8C]/50 focus:border-[#C89B3C]/80 focus:outline-none focus:ring-1 focus:ring-[#C89B3C]/30"
+                  className="w-full min-w-0 rounded-lg border border-[#785A28]/50 bg-[#091428] py-2.5 pl-9 pr-9 text-xs text-[#F0E6D2] placeholder:text-[#A09B8C]/50 focus:border-[#C89B3C]/80 focus:outline-none focus:ring-1 focus:ring-[#C89B3C]/30"
                 />
                 {filters.search && (
                   <button
@@ -193,7 +193,7 @@ export function ItemSearchTab({ isActive }: { isActive: boolean }) {
                 className="relative inline-flex h-10 shrink-0 items-center gap-1.5 rounded-lg border border-[#785A28]/50 bg-[#091428] px-3 text-xs font-semibold text-[#F0E6D2] transition hover:border-[#C89B3C]/60"
               >
                 <FilterIcon className="h-4 w-4 text-[#C89B3C]" />
-                フィルター
+                <span className="hidden sm:inline">フィルター</span>
                 {activeFilterCount > 0 && (
                   <span className="absolute -right-1.5 -top-1.5 grid h-5 min-w-5 place-items-center rounded-full bg-[#C89B3C] px-1 text-[10px] font-bold tabular-nums text-[#010A13]">
                     {activeFilterCount}

@@ -73,9 +73,6 @@ export function ItemCard({ item, index }: ItemCardProps) {
               <span className={`h-1 w-1 shrink-0 rounded-full ${category.dot}`} />
               {category.label}
             </span>
-            <span className="text-[9px] text-[#A09B8C]/60">
-              売却 {formatItemGold(item.gold.sell)}
-            </span>
           </div>
         </div>
       </header>
@@ -112,11 +109,11 @@ export function ItemCard({ item, index }: ItemCardProps) {
       <div className="px-4 pt-3">
         <p
           title={item.description}
-          className={`text-[11px] leading-relaxed text-[#C7C1B4] ${
+          className={`whitespace-pre-line text-[11px] leading-relaxed text-[#C7C1B4] ${
             !expanded && isLongDescription ? 'line-clamp-3' : ''
           }`}
         >
-          {item.description || '説明文なし'}
+          {item.description || '固有効果なし'}
         </p>
         {isLongDescription && (
           <button

@@ -50,14 +50,14 @@ export function FilterPanel({
     <div className="space-y-5">
       <div>
         <SectionTitle hint="リアルタイム">検索</SectionTitle>
-        <div className="relative">
+        <div className="relative min-w-0">
           <SearchIcon className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#C89B3C]/80" />
           <input
             type="text"
             value={search}
             onChange={(event) => onSearchChange(event.target.value)}
             placeholder="チャンピオン名、スキル名で検索..."
-            className="w-full rounded-lg border border-[#785A28]/50 bg-[#010A13]/80 py-2.5 pl-9 pr-9 text-xs text-[#F0E6D2] placeholder:text-[#A09B8C]/50 focus:border-[#C89B3C]/80 focus:outline-none focus:ring-1 focus:ring-[#C89B3C]/30"
+            className="w-full min-w-0 rounded-lg border border-[#785A28]/50 bg-[#010A13]/80 py-2.5 pl-9 pr-9 text-xs text-[#F0E6D2] placeholder:text-[#A09B8C]/50 focus:border-[#C89B3C]/80 focus:outline-none focus:ring-1 focus:ring-[#C89B3C]/30"
           />
           {search && (
             <button
