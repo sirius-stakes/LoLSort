@@ -12,6 +12,7 @@ import {
 } from './components/Icons'
 import { CHAMPION_COUNT, DATA_META, SKILL_COUNT } from './data/champions'
 import { ITEM_COUNT, ITEM_DATA_META } from './data/items'
+import { BuildRecommenderTab } from './features/buildRecommender/BuildRecommenderTab'
 import { ItemSearchTab } from './features/itemSearch/ItemSearchTab'
 import { FilterPanel } from './features/skillSearch/FilterPanel'
 import { Header, type MainTab } from './features/skillSearch/Header'
@@ -351,6 +352,15 @@ export default function App() {
           className={activeTab === 'items' ? '' : 'hidden'}
         >
           <ItemSearchTab isActive={activeTab === 'items'} />
+        </div>
+
+        <div
+          id="panel-build"
+          role="tabpanel"
+          aria-labelledby="tab-build"
+          className={activeTab === 'build' ? '' : 'hidden'}
+        >
+          <BuildRecommenderTab />
         </div>
 
         <div

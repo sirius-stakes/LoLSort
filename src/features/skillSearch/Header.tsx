@@ -1,6 +1,12 @@
 import { ScrollIcon } from '../../components/Icons'
 
-export type MainTab = 'search' | 'items' | 'similar' | 'cc-chain' | 'ranking'
+export type MainTab =
+  | 'search'
+  | 'items'
+  | 'build'
+  | 'similar'
+  | 'cc-chain'
+  | 'ranking'
 
 interface HeaderProps {
   patchVersion: string
@@ -16,6 +22,7 @@ interface HeaderProps {
 const TABS: Array<{ id: MainTab; label: string }> = [
   { id: 'search', label: 'スキル検索' },
   { id: 'items', label: 'アイテム検索' },
+  { id: 'build', label: 'ビルド推薦' },
   { id: 'similar', label: '類似チャンピオン診断' },
   { id: 'cc-chain', label: 'CCチェイン計算機' },
   { id: 'ranking', label: '効果数値ランキング' },
