@@ -1,11 +1,12 @@
 import { ScrollIcon } from '../../components/Icons'
 
-export type MainTab = 'search' | 'similar' | 'cc-chain' | 'ranking'
+export type MainTab = 'search' | 'items' | 'similar' | 'cc-chain' | 'ranking'
 
 interface HeaderProps {
   patchVersion: string
   championCount: number
   skillCount: number
+  itemCount: number
   activeTab: MainTab
   onTabChange: (tab: MainTab) => void
   patchNotesOpen: boolean
@@ -14,6 +15,7 @@ interface HeaderProps {
 
 const TABS: Array<{ id: MainTab; label: string }> = [
   { id: 'search', label: 'スキル検索' },
+  { id: 'items', label: 'アイテム検索' },
   { id: 'similar', label: '類似チャンピオン診断' },
   { id: 'cc-chain', label: 'CCチェイン計算機' },
   { id: 'ranking', label: '効果数値ランキング' },
@@ -23,6 +25,7 @@ export function Header({
   patchVersion,
   championCount,
   skillCount,
+  itemCount,
   activeTab,
   onTabChange,
   patchNotesOpen,
@@ -82,6 +85,9 @@ export function Header({
             </span>
             <span className="rounded-full border border-[#785A28]/40 bg-[#0A1428]/60 px-3 py-1 text-[#A09B8C]">
               <strong className="font-semibold text-[#F0E6D2]">{skillCount}</strong> スキル
+            </span>
+            <span className="rounded-full border border-[#785A28]/40 bg-[#0A1428]/60 px-3 py-1 text-[#A09B8C]">
+              <strong className="font-semibold text-[#F0E6D2]">{itemCount}</strong> アイテム
             </span>
           </div>
         </div>

@@ -11,6 +11,8 @@ import {
   XIcon,
 } from './components/Icons'
 import { CHAMPION_COUNT, DATA_META, SKILL_COUNT } from './data/champions'
+import { ITEM_COUNT, ITEM_DATA_META } from './data/items'
+import { ItemSearchTab } from './features/itemSearch/ItemSearchTab'
 import { FilterPanel } from './features/skillSearch/FilterPanel'
 import { Header, type MainTab } from './features/skillSearch/Header'
 import { SkillCard } from './features/skillSearch/SkillCard'
@@ -202,6 +204,7 @@ export default function App() {
         patchVersion={DATA_META.version}
         championCount={CHAMPION_COUNT}
         skillCount={SKILL_COUNT}
+        itemCount={ITEM_COUNT}
         activeTab={activeTab}
         onTabChange={(tab) => {
           setActiveTab(tab)
@@ -342,6 +345,15 @@ export default function App() {
         </div>
 
         <div
+          id="panel-items"
+          role="tabpanel"
+          aria-labelledby="tab-items"
+          className={activeTab === 'items' ? '' : 'hidden'}
+        >
+          <ItemSearchTab isActive={activeTab === 'items'} />
+        </div>
+
+        <div
           id="panel-similar"
           role="tabpanel"
           aria-labelledby="tab-similar"
@@ -374,6 +386,10 @@ export default function App() {
           <p>
             Data Dragon {DATA_META.version} (ja_JP) — {CHAMPION_COUNT} チャンピオン /{' '}
             {SKILL_COUNT} スキル
+          </p>
+          <p className="mt-1">
+            アイテムデータ Data Dragon {ITEM_DATA_META.version} (ja_JP) — {ITEM_COUNT}{' '}
+            アイテム
           </p>
           <p className="mt-1">
             RIFT EFFECTS は Riot Games 非公式のファンメイドツールです。League of Legends
